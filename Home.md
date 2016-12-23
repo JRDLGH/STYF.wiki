@@ -67,3 +67,9 @@ Une fois ses informations correctement rentré, l'utilisateur peut discuter avec
 Le mode graphique est plus léger et donc plus simple, rentrer vos informations afin de vous connecter/inscrire. Une fois logé, entrez les informations serveur(port,ip) et connectez vous en appuyant sur le bouton start en bas a gauche.
 
 Une fois le bouton start cliqué, vous serez connecté à la discussion sélectionner. Pour quitter la conversation cliquer sur le bouton stop en bas à droite.
+
+# Diagramme UML
+## Client
+http://hpics.li/d5160eb
+## Serveur
+http://hpics.li/fe67796
