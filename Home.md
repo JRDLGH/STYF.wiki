@@ -31,6 +31,7 @@ Nécéssite le driver postgresql pour l'utiliser.
 
 ## Manuel de fonctionnement
 ### Le serveur
+Acces: https://github.com/JRDLGH/STYF/tree/master/STYFServerFinal/STYFServer/src
 Le serveur à une fonction primordiale dans cette application. C'est lui qui s'occupera d'accepter les clients, de les identifiers, des les gérer et de gérer les conversations dans lesquelles ils se trouvent.
 
 Voici différentes fonctions qu'assure le serveur:
@@ -53,6 +54,7 @@ Une fois le serveur lancer vous pouvez executer des commandes dans le petite zon
 Tapez help pour avoir accès à la liste de commande disponible et leurs fonctions.
 
 ###Le client
+acces:https://github.com/JRDLGH/STYF/tree/master/STYFClientFinal/src/client
 Le client est identifié via un pseudo(username) et un mot de passe(password), ces informations lui sont demandés au démarrage. Si le client n'est pas inscrit, il peut choisir de s'inscrire en tant que membre, sinon il peut se connecter, choisir sa conversation et discuter avec ses amis.
 
 ####Console
